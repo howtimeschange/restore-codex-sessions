@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restore Codex Sessions"
+  short_description: "Find and revive hidden Codex thread history"
+  default_prompt: "Use $restore-codex-sessions to find and restore the Codex session history for this project."
